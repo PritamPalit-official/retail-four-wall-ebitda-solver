@@ -1,0 +1,41 @@
+name: Four-Wall EBITDA & Solver CI
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Run Four-Wall EBITDA & MILP Solver Pipeline
+        run: |
+          python -m fourwallkit.pipeline
+
+      - name: Run Pytest Suite
+        run: |
+          pytest -v
+
+      - name: Verify Generated Artifacts
+        run: |
+          test -f excel/Retail_Four_Wall_EBITDA_Solver.xlsx
+          test -f assets/readout_snapshot.json
+          test -f images/fourwall_ebitda_waterfall.png
+          test -f images/spatial_cannibalization_map.png
+          test -f images/solver_budget_frontier.png
+          test -f images/regional_action_allocation.png

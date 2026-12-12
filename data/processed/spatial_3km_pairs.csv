@@ -1,0 +1,116 @@
+store_a,store_a_name,city_a,region_a,store_b,store_b_name,city_b,region_b,distance_km,proximity_weight,pair_transfer_discount,cluster_risk_tier
+STR-006,Noida Arcade #006,Noida Sector 18,North,STR-012,Noida Corner #012,Noida Sector 18,North,0.0205,0.9932,0.2185,HIGH
+STR-091,Kolkata Arcade #091,Kolkata Park Street,East,STR-100,Kolkata Square #100,Kolkata Park Street,East,0.0513,0.9829,0.2162,HIGH
+STR-098,Salt Galleria #098,Salt Lake Sec V,East,STR-101,Salt Corner #101,Salt Lake Sec V,East,0.1545,0.9485,0.2087,HIGH
+STR-069,Ahmedabad Square #069,Ahmedabad CG Road,West,STR-072,Ahmedabad Arcade #072,Ahmedabad CG Road,West,0.1577,0.9474,0.2084,HIGH
+STR-064,Mumbai Arcade #064,Mumbai Bandra,West,STR-070,Mumbai Corner #070,Mumbai Bandra,West,0.1807,0.9398,0.2068,HIGH
+STR-011,Gurugram Square #011,Gurugram CyberHub,North,STR-014,Gurugram Arcade #014,Gurugram CyberHub,North,0.2357,0.9214,0.2027,HIGH
+STR-063,Ahmedabad Galleria #063,Ahmedabad CG Road,West,STR-066,Ahmedabad Corner #066,Ahmedabad CG Road,West,0.2486,0.9171,0.2018,HIGH
+STR-092,Salt Square #092,Salt Lake Sec V,East,STR-095,Salt Arcade #095,Salt Lake Sec V,East,0.2771,0.9076,0.1997,HIGH
+STR-093,Bhubaneswar Corner #093,Bhubaneswar Janpath,East,STR-099,Bhubaneswar Arcade #099,Bhubaneswar Janpath,East,0.2858,0.9047,0.199,HIGH
+STR-094,Kolkata Galleria #094,Kolkata Park Street,East,STR-103,Kolkata Arcade #103,Kolkata Park Street,East,0.2969,0.901,0.1982,HIGH
+STR-100,Kolkata Square #100,Kolkata Park Street,East,STR-103,Kolkata Arcade #103,Kolkata Park Street,East,0.3037,0.8988,0.1977,HIGH
+STR-062,Pune Corner #062,Pune FC Road,West,STR-074,Pune Corner #074,Pune FC Road,West,0.3046,0.8985,0.1977,HIGH
+STR-071,Pune Galleria #071,Pune FC Road,West,STR-074,Pune Corner #074,Pune FC Road,West,0.3091,0.897,0.1973,HIGH
+STR-062,Pune Corner #062,Pune FC Road,West,STR-071,Pune Galleria #071,Pune FC Road,West,0.3255,0.8915,0.1961,HIGH
+STR-091,Kolkata Arcade #091,Kolkata Park Street,East,STR-103,Kolkata Arcade #103,Kolkata Park Street,East,0.3456,0.8848,0.1947,HIGH
+STR-002,Gurugram Arcade #002,Gurugram CyberHub,North,STR-014,Gurugram Arcade #014,Gurugram CyberHub,North,0.3657,0.8781,0.1932,HIGH
+STR-002,Gurugram Arcade #002,Gurugram CyberHub,North,STR-011,Gurugram Square #011,Gurugram CyberHub,North,0.416,0.8613,0.1895,HIGH
+STR-033,Hyderabad Arcade #033,Hyderabad Jubilee,South,STR-039,Hyderabad Corner #039,Hyderabad Jubilee,South,0.425,0.8583,0.1888,HIGH
+STR-002,Gurugram Arcade #002,Gurugram CyberHub,North,STR-008,Gurugram Corner #008,Gurugram CyberHub,North,0.4491,0.8503,0.1871,HIGH
+STR-033,Hyderabad Arcade #033,Hyderabad Jubilee,South,STR-036,Hyderabad Galleria #036,Hyderabad Jubilee,South,0.4577,0.8474,0.1864,HIGH
+STR-031,Bengaluru Corner #031,Bengaluru Indiranagar,South,STR-034,Bengaluru Square #034,Bengaluru Indiranagar,South,0.458,0.8473,0.1864,HIGH
+STR-001,Delhi Galleria #001,Delhi Connaught,North,STR-010,Delhi Arcade #010,Delhi Connaught,North,0.4613,0.8462,0.1862,HIGH
+STR-061,Mumbai Square #061,Mumbai Bandra,West,STR-067,Mumbai Galleria #067,Mumbai Bandra,West,0.4699,0.8434,0.1855,HIGH
+STR-032,Chennai Galleria #032,Chennai T. Nagar,South,STR-044,Chennai Galleria #044,Chennai T. Nagar,South,0.4859,0.838,0.1844,HIGH
+STR-004,Delhi Corner #004,Delhi Connaught,North,STR-007,Delhi Square #007,Delhi Connaught,North,0.488,0.8373,0.1842,HIGH
+STR-035,Chennai Corner #035,Chennai T. Nagar,South,STR-038,Chennai Square #038,Chennai T. Nagar,South,0.5291,0.8236,0.1812,HIGH
+STR-041,Chennai Arcade #041,Chennai T. Nagar,South,STR-044,Chennai Galleria #044,Chennai T. Nagar,South,0.5291,0.8236,0.1812,HIGH
+STR-040,Bengaluru Galleria #040,Bengaluru Indiranagar,South,STR-043,Bengaluru Corner #043,Bengaluru Indiranagar,South,0.5658,0.8114,0.1785,HIGH
+STR-093,Bhubaneswar Corner #093,Bhubaneswar Janpath,East,STR-096,Bhubaneswar Square #096,Bhubaneswar Janpath,East,0.575,0.8083,0.1778,HIGH
+STR-094,Kolkata Galleria #094,Kolkata Park Street,East,STR-100,Kolkata Square #100,Kolkata Park Street,East,0.5901,0.8033,0.1767,HIGH
+STR-001,Delhi Galleria #001,Delhi Connaught,North,STR-013,Delhi Galleria #013,Delhi Connaught,North,0.5912,0.8029,0.1766,HIGH
+STR-066,Ahmedabad Corner #066,Ahmedabad CG Road,West,STR-072,Ahmedabad Arcade #072,Ahmedabad CG Road,West,0.5993,0.8002,0.176,HIGH
+STR-091,Kolkata Arcade #091,Kolkata Park Street,East,STR-094,Kolkata Galleria #094,Kolkata Park Street,East,0.636,0.788,0.1734,HIGH
+STR-037,Bengaluru Arcade #037,Bengaluru Indiranagar,South,STR-043,Bengaluru Corner #043,Bengaluru Indiranagar,South,0.6624,0.7792,0.1714,HIGH
+STR-007,Delhi Square #007,Delhi Connaught,North,STR-013,Delhi Galleria #013,Delhi Connaught,North,0.6897,0.7701,0.1694,HIGH
+STR-065,Pune Square #065,Pune FC Road,West,STR-071,Pune Galleria #071,Pune FC Road,West,0.7111,0.763,0.1679,HIGH
+STR-006,Noida Arcade #006,Noida Sector 18,North,STR-009,Noida Galleria #009,Noida Sector 18,North,0.7287,0.7571,0.1666,HIGH
+STR-009,Noida Galleria #009,Noida Sector 18,North,STR-012,Noida Corner #012,Noida Sector 18,North,0.7332,0.7556,0.1662,HIGH
+STR-001,Delhi Galleria #001,Delhi Connaught,North,STR-007,Delhi Square #007,Delhi Connaught,North,0.7382,0.7539,0.1659,HIGH
+STR-066,Ahmedabad Corner #066,Ahmedabad CG Road,West,STR-069,Ahmedabad Square #069,Ahmedabad CG Road,West,0.7424,0.7525,0.1656,HIGH
+STR-063,Ahmedabad Galleria #063,Ahmedabad CG Road,West,STR-072,Ahmedabad Arcade #072,Ahmedabad CG Road,West,0.7502,0.7499,0.165,HIGH
+STR-032,Chennai Galleria #032,Chennai T. Nagar,South,STR-041,Chennai Arcade #041,Chennai T. Nagar,South,0.7696,0.7435,0.1636,HIGH
+STR-008,Gurugram Corner #008,Gurugram CyberHub,North,STR-014,Gurugram Arcade #014,Gurugram CyberHub,North,0.8054,0.7315,0.1609,HIGH
+STR-092,Salt Square #092,Salt Lake Sec V,East,STR-104,Salt Square #104,Salt Lake Sec V,East,0.8111,0.7296,0.1605,HIGH
+STR-096,Bhubaneswar Square #096,Bhubaneswar Janpath,East,STR-099,Bhubaneswar Arcade #099,Bhubaneswar Janpath,East,0.8183,0.7272,0.16,HIGH
+STR-068,Pune Arcade #068,Pune FC Road,West,STR-071,Pune Galleria #071,Pune FC Road,West,0.8253,0.7249,0.1595,HIGH
+STR-008,Gurugram Corner #008,Gurugram CyberHub,North,STR-011,Gurugram Square #011,Gurugram CyberHub,North,0.8559,0.7147,0.1572,HIGH
+STR-065,Pune Square #065,Pune FC Road,West,STR-068,Pune Arcade #068,Pune FC Road,West,0.8576,0.7141,0.1571,HIGH
+STR-035,Chennai Corner #035,Chennai T. Nagar,South,STR-044,Chennai Galleria #044,Chennai T. Nagar,South,0.8576,0.7141,0.1571,HIGH
+STR-036,Hyderabad Galleria #036,Hyderabad Jubilee,South,STR-039,Hyderabad Corner #039,Hyderabad Jubilee,South,0.8723,0.7092,0.156,HIGH
+STR-005,Gurugram Galleria #005,Gurugram CyberHub,North,STR-008,Gurugram Corner #008,Gurugram CyberHub,North,0.874,0.7087,0.1559,HIGH
+STR-099,Bhubaneswar Arcade #099,Bhubaneswar Janpath,East,STR-102,Bhubaneswar Galleria #102,Bhubaneswar Janpath,East,0.8976,0.7008,0.1542,HIGH
+STR-063,Ahmedabad Galleria #063,Ahmedabad CG Road,West,STR-069,Ahmedabad Square #069,Ahmedabad CG Road,West,0.9055,0.6982,0.1536,HIGH
+STR-095,Salt Arcade #095,Salt Lake Sec V,East,STR-104,Salt Square #104,Salt Lake Sec V,East,0.9324,0.6892,0.1516,HIGH
+STR-062,Pune Corner #062,Pune FC Road,West,STR-068,Pune Arcade #068,Pune FC Road,West,0.9333,0.6889,0.1516,HIGH
+STR-065,Pune Square #065,Pune FC Road,West,STR-074,Pune Corner #074,Pune FC Road,West,0.9587,0.6804,0.1497,HIGH
+STR-038,Chennai Square #038,Chennai T. Nagar,South,STR-044,Chennai Galleria #044,Chennai T. Nagar,South,0.9681,0.6773,0.149,HIGH
+STR-002,Gurugram Arcade #002,Gurugram CyberHub,North,STR-005,Gurugram Galleria #005,Gurugram CyberHub,North,1.0115,0.6628,0.1458,MEDIUM
+STR-062,Pune Corner #062,Pune FC Road,West,STR-065,Pune Square #065,Pune FC Road,West,1.0303,0.6566,0.1445,MEDIUM
+STR-067,Mumbai Galleria #067,Mumbai Bandra,West,STR-070,Mumbai Corner #070,Mumbai Bandra,West,1.0436,0.6521,0.1435,MEDIUM
+STR-010,Delhi Arcade #010,Delhi Connaught,North,STR-013,Delhi Galleria #013,Delhi Connaught,North,1.0522,0.6493,0.1428,MEDIUM
+STR-007,Delhi Square #007,Delhi Connaught,North,STR-010,Delhi Arcade #010,Delhi Connaught,North,1.0548,0.6484,0.1426,MEDIUM
+STR-003,Noida Square #003,Noida Sector 18,North,STR-009,Noida Galleria #009,Noida Sector 18,North,1.0719,0.6427,0.1414,MEDIUM
+STR-093,Bhubaneswar Corner #093,Bhubaneswar Janpath,East,STR-102,Bhubaneswar Galleria #102,Bhubaneswar Janpath,East,1.0848,0.6384,0.1404,MEDIUM
+STR-061,Mumbai Square #061,Mumbai Bandra,West,STR-070,Mumbai Corner #070,Mumbai Bandra,West,1.0952,0.6349,0.1397,MEDIUM
+STR-068,Pune Arcade #068,Pune FC Road,West,STR-074,Pune Corner #074,Pune FC Road,West,1.1152,0.6283,0.1382,MEDIUM
+STR-004,Delhi Corner #004,Delhi Connaught,North,STR-013,Delhi Galleria #013,Delhi Connaught,North,1.1241,0.6253,0.1376,MEDIUM
+STR-067,Mumbai Galleria #067,Mumbai Bandra,West,STR-073,Mumbai Square #073,Mumbai Bandra,West,1.131,0.623,0.1371,MEDIUM
+STR-064,Mumbai Arcade #064,Mumbai Bandra,West,STR-067,Mumbai Galleria #067,Mumbai Bandra,West,1.1494,0.6169,0.1357,MEDIUM
+STR-037,Bengaluru Arcade #037,Bengaluru Indiranagar,South,STR-040,Bengaluru Galleria #040,Bengaluru Indiranagar,South,1.1688,0.6104,0.1343,MEDIUM
+STR-035,Chennai Corner #035,Chennai T. Nagar,South,STR-041,Chennai Arcade #041,Chennai T. Nagar,South,1.1794,0.6069,0.1335,MEDIUM
+STR-005,Gurugram Galleria #005,Gurugram CyberHub,North,STR-011,Gurugram Square #011,Gurugram CyberHub,North,1.1817,0.6061,0.1333,MEDIUM
+STR-092,Salt Square #092,Salt Lake Sec V,East,STR-101,Salt Corner #101,Salt Lake Sec V,East,1.1994,0.6002,0.132,MEDIUM
+STR-092,Salt Square #092,Salt Lake Sec V,East,STR-098,Salt Galleria #098,Salt Lake Sec V,East,1.2163,0.5946,0.1308,MEDIUM
+STR-001,Delhi Galleria #001,Delhi Connaught,North,STR-004,Delhi Corner #004,Delhi Connaught,North,1.2179,0.594,0.1307,MEDIUM
+STR-091,Kolkata Arcade #091,Kolkata Park Street,East,STR-097,Kolkata Corner #097,Kolkata Park Street,East,1.2221,0.5926,0.1304,MEDIUM
+STR-032,Chennai Galleria #032,Chennai T. Nagar,South,STR-038,Chennai Square #038,Chennai T. Nagar,South,1.2475,0.5842,0.1285,MEDIUM
+STR-097,Kolkata Corner #097,Kolkata Park Street,East,STR-100,Kolkata Square #100,Kolkata Park Street,East,1.2485,0.5838,0.1284,MEDIUM
+STR-061,Mumbai Square #061,Mumbai Bandra,West,STR-064,Mumbai Arcade #064,Mumbai Bandra,West,1.2508,0.5831,0.1283,MEDIUM
+STR-097,Kolkata Corner #097,Kolkata Park Street,East,STR-103,Kolkata Arcade #103,Kolkata Park Street,East,1.2528,0.5824,0.1281,MEDIUM
+STR-032,Chennai Galleria #032,Chennai T. Nagar,South,STR-035,Chennai Corner #035,Chennai T. Nagar,South,1.2925,0.5692,0.1252,MEDIUM
+STR-096,Bhubaneswar Square #096,Bhubaneswar Janpath,East,STR-102,Bhubaneswar Galleria #102,Bhubaneswar Janpath,East,1.3004,0.5665,0.1246,MEDIUM
+STR-005,Gurugram Galleria #005,Gurugram CyberHub,North,STR-014,Gurugram Arcade #014,Gurugram CyberHub,North,1.3068,0.5644,0.1242,MEDIUM
+STR-039,Hyderabad Corner #039,Hyderabad Jubilee,South,STR-042,Hyderabad Square #042,Hyderabad Jubilee,South,1.321,0.5597,0.1231,MEDIUM
+STR-094,Kolkata Galleria #094,Kolkata Park Street,East,STR-097,Kolkata Corner #097,Kolkata Park Street,East,1.4219,0.526,0.1157,MEDIUM
+STR-033,Hyderabad Arcade #033,Hyderabad Jubilee,South,STR-042,Hyderabad Square #042,Hyderabad Jubilee,South,1.4367,0.5211,0.1146,MEDIUM
+STR-038,Chennai Square #038,Chennai T. Nagar,South,STR-041,Chennai Arcade #041,Chennai T. Nagar,South,1.4424,0.5192,0.1142,MEDIUM
+STR-095,Salt Arcade #095,Salt Lake Sec V,East,STR-101,Salt Corner #101,Salt Lake Sec V,East,1.4553,0.5149,0.1133,MEDIUM
+STR-098,Salt Galleria #098,Salt Lake Sec V,East,STR-104,Salt Square #104,Salt Lake Sec V,East,1.4649,0.5117,0.1126,MEDIUM
+STR-004,Delhi Corner #004,Delhi Connaught,North,STR-010,Delhi Arcade #010,Delhi Connaught,North,1.4796,0.5068,0.1115,MEDIUM
+STR-095,Salt Arcade #095,Salt Lake Sec V,East,STR-098,Salt Galleria #098,Salt Lake Sec V,East,1.4826,0.5058,0.1113,MEDIUM
+STR-101,Salt Corner #101,Salt Lake Sec V,East,STR-104,Salt Square #104,Salt Lake Sec V,East,1.5337,0.4888,0.1075,MEDIUM
+STR-036,Hyderabad Galleria #036,Hyderabad Jubilee,South,STR-042,Hyderabad Square #042,Hyderabad Jubilee,South,1.5564,0.4812,0.1059,MEDIUM
+STR-064,Mumbai Arcade #064,Mumbai Bandra,West,STR-073,Mumbai Square #073,Mumbai Bandra,West,1.5744,0.4752,0.1045,MEDIUM
+STR-061,Mumbai Square #061,Mumbai Bandra,West,STR-073,Mumbai Square #073,Mumbai Bandra,West,1.6007,0.4664,0.1026,MEDIUM
+STR-070,Mumbai Corner #070,Mumbai Bandra,West,STR-073,Mumbai Square #073,Mumbai Bandra,West,1.6041,0.4653,0.1024,MEDIUM
+STR-034,Bengaluru Square #034,Bengaluru Indiranagar,South,STR-037,Bengaluru Arcade #037,Bengaluru Indiranagar,South,1.6191,0.4603,0.1013,MEDIUM
+STR-034,Bengaluru Square #034,Bengaluru Indiranagar,South,STR-040,Bengaluru Galleria #040,Bengaluru Indiranagar,South,1.6507,0.4498,0.099,MEDIUM
+STR-031,Bengaluru Corner #031,Bengaluru Indiranagar,South,STR-040,Bengaluru Galleria #040,Bengaluru Indiranagar,South,1.6985,0.4338,0.0954,MEDIUM
+STR-034,Bengaluru Square #034,Bengaluru Indiranagar,South,STR-043,Bengaluru Corner #043,Bengaluru Indiranagar,South,1.7169,0.4277,0.0941,MEDIUM
+STR-001,Delhi Galleria #001,Delhi Connaught,North,STR-027,Noida Square #027,Noida Sector 18,North,1.717,0.4277,0.0941,MEDIUM
+STR-097,Kolkata Corner #097,Kolkata Park Street,East,STR-116,Salt Square #116,Salt Lake Sec V,East,1.7441,0.4186,0.0921,MEDIUM
+STR-010,Delhi Arcade #010,Delhi Connaught,North,STR-027,Noida Square #027,Noida Sector 18,North,1.7676,0.4108,0.0904,MEDIUM
+STR-003,Noida Square #003,Noida Sector 18,North,STR-006,Noida Arcade #006,Noida Sector 18,North,1.8007,0.3998,0.088,MEDIUM
+STR-013,Delhi Galleria #013,Delhi Connaught,North,STR-027,Noida Square #027,Noida Sector 18,North,1.8019,0.3994,0.0879,MEDIUM
+STR-003,Noida Square #003,Noida Sector 18,North,STR-012,Noida Corner #012,Noida Sector 18,North,1.805,0.3983,0.0876,MEDIUM
+STR-031,Bengaluru Corner #031,Bengaluru Indiranagar,South,STR-043,Bengaluru Corner #043,Bengaluru Indiranagar,South,1.9042,0.3653,0.0804,MEDIUM
+STR-031,Bengaluru Corner #031,Bengaluru Indiranagar,South,STR-037,Bengaluru Arcade #037,Bengaluru Indiranagar,South,1.9454,0.3515,0.0773,MEDIUM
+STR-021,Noida Galleria #021,Noida Sector 18,North,STR-025,Delhi Galleria #025,Delhi Connaught,North,2.0106,0.3298,0.0726,LOW
+STR-007,Delhi Square #007,Delhi Connaught,North,STR-027,Noida Square #027,Noida Sector 18,North,2.3845,0.2052,0.0451,LOW
+STR-015,Noida Square #015,Noida Sector 18,North,STR-025,Delhi Galleria #025,Delhi Connaught,North,2.3967,0.2011,0.0442,LOW
+STR-091,Kolkata Arcade #091,Kolkata Park Street,East,STR-116,Salt Square #116,Salt Lake Sec V,East,2.6926,0.1025,0.0225,LOW
+STR-100,Kolkata Square #100,Kolkata Park Street,East,STR-116,Salt Square #116,Salt Lake Sec V,East,2.7371,0.0876,0.0193,LOW
+STR-103,Kolkata Arcade #103,Kolkata Park Street,East,STR-116,Salt Square #116,Salt Lake Sec V,East,2.8662,0.0446,0.0098,LOW
+STR-004,Delhi Corner #004,Delhi Connaught,North,STR-027,Noida Square #027,Noida Sector 18,North,2.8689,0.0437,0.0096,LOW

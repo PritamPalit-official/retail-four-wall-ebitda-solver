@@ -1,0 +1,121 @@
+store_id,store_name,region,city,action,capex_m,gross_annual_lift_m,transfer_factor,net_annual_lift_m,incremental_3yr_npv_m,is_active,decision_flag
+STR-001,Delhi Galleria #001,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-002,Gurugram Arcade #002,North,Gurugram CyberHub,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-003,Noida Square #003,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-004,Delhi Corner #004,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-005,Gurugram Galleria #005,North,Gurugram CyberHub,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-006,Noida Arcade #006,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-007,Delhi Square #007,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-008,Gurugram Corner #008,North,Gurugram CyberHub,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-009,Noida Galleria #009,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-010,Delhi Arcade #010,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-011,Gurugram Square #011,North,Gurugram CyberHub,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-012,Noida Corner #012,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-013,Delhi Galleria #013,North,Delhi Connaught,Close,2.78,6.3981,1.0,6.3981,13.1313,0,1
+STR-014,Gurugram Arcade #014,North,Gurugram CyberHub,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-015,Noida Square #015,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-016,Jaipur Corner #016,North,Jaipur MI Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-017,Chandigarh Galleria #017,North,Chandigarh Sec 17,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-018,Lucknow Arcade #018,North,Lucknow Hazratganj,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-019,Delhi Square #019,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-020,Gurugram Corner #020,North,Gurugram CyberHub,Relocate,17.3455,21.6187,1.0,21.6187,36.4169,1,1
+STR-021,Noida Galleria #021,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-022,Jaipur Arcade #022,North,Jaipur MI Road,Close,2.78,6.9355,1.0,6.9355,14.4676,0,1
+STR-023,Chandigarh Square #023,North,Chandigarh Sec 17,Remodel,14.9654,15.3709,1.0,15.3709,23.2597,1,1
+STR-024,Lucknow Corner #024,North,Lucknow Hazratganj,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-025,Delhi Galleria #025,North,Delhi Connaught,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-026,Gurugram Arcade #026,North,Gurugram CyberHub,Remodel,13.7931,17.8202,1.0,17.8202,30.5231,1,1
+STR-027,Noida Square #027,North,Noida Sector 18,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-028,Jaipur Corner #028,North,Jaipur MI Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-029,Chandigarh Galleria #029,North,Chandigarh Sec 17,Close,2.78,4.0034,1.0,4.0034,7.1759,0,1
+STR-030,Lucknow Arcade #030,North,Lucknow Hazratganj,Close,2.78,3.8356,1.0,3.8356,6.7586,0,1
+STR-031,Bengaluru Corner #031,South,Bengaluru Indiranagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-032,Chennai Galleria #032,South,Chennai T. Nagar,Close,1.94,7.9841,1.0,7.9841,17.9152,0,1
+STR-033,Hyderabad Arcade #033,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-034,Bengaluru Square #034,South,Bengaluru Indiranagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-035,Chennai Corner #035,South,Chennai T. Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-036,Hyderabad Galleria #036,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-037,Bengaluru Arcade #037,South,Bengaluru Indiranagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-038,Chennai Square #038,South,Chennai T. Nagar,Close,1.94,7.2268,1.0,7.2268,16.032,0,1
+STR-039,Hyderabad Corner #039,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-040,Bengaluru Galleria #040,South,Bengaluru Indiranagar,Close,1.94,11.4636,1.0,11.4636,26.5682,0,1
+STR-041,Chennai Arcade #041,South,Chennai T. Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-042,Hyderabad Square #042,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-043,Bengaluru Corner #043,South,Bengaluru Indiranagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-044,Chennai Galleria #044,South,Chennai T. Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-045,Hyderabad Arcade #045,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-046,Kochi Square #046,South,Kochi MG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-047,Coimbatore Corner #047,South,Coimbatore RS Puram,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-048,Mysuru Galleria #048,South,Mysuru Sayyaji Rao,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-049,Bengaluru Arcade #049,South,Bengaluru Indiranagar,Remodel,14.5255,16.0602,1.0,16.0602,25.4138,1,1
+STR-050,Chennai Square #050,South,Chennai T. Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-051,Hyderabad Corner #051,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-052,Kochi Galleria #052,South,Kochi MG Road,Close,2.22,6.3791,1.0,6.3791,13.6439,0,1
+STR-053,Coimbatore Arcade #053,South,Coimbatore RS Puram,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-054,Mysuru Square #054,South,Mysuru Sayyaji Rao,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-055,Bengaluru Corner #055,South,Bengaluru Indiranagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-056,Chennai Galleria #056,South,Chennai T. Nagar,Relocate,20.1515,25.5385,1.0,25.5385,43.3589,1,1
+STR-057,Hyderabad Arcade #057,South,Hyderabad Jubilee,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-058,Kochi Square #058,South,Kochi MG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-059,Coimbatore Corner #059,South,Coimbatore RS Puram,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-060,Mysuru Galleria #060,South,Mysuru Sayyaji Rao,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-061,Mumbai Square #061,West,Mumbai Bandra,Close,1.94,7.3348,1.0,7.3348,16.3004,0,1
+STR-062,Pune Corner #062,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-063,Ahmedabad Galleria #063,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-064,Mumbai Arcade #064,West,Mumbai Bandra,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-065,Pune Square #065,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-066,Ahmedabad Corner #066,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-067,Mumbai Galleria #067,West,Mumbai Bandra,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-068,Pune Arcade #068,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-069,Ahmedabad Square #069,West,Ahmedabad CG Road,Close,2.78,6.1615,1.0,6.1615,12.5428,0,1
+STR-070,Mumbai Corner #070,West,Mumbai Bandra,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-071,Pune Galleria #071,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-072,Ahmedabad Arcade #072,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-073,Mumbai Square #073,West,Mumbai Bandra,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-074,Pune Corner #074,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-075,Ahmedabad Galleria #075,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-076,Surat Arcade #076,West,Surat Dumas Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-077,Thane Square #077,West,Thane Ghodbunder,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-078,Indore Corner #078,West,Indore Vijay Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-079,Mumbai Galleria #079,West,Mumbai Bandra,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-080,Pune Arcade #080,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-081,Ahmedabad Square #081,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-082,Surat Corner #082,West,Surat Dumas Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-083,Thane Galleria #083,West,Thane Ghodbunder,Close,1.94,3.8002,1.0,3.8002,7.5105,0,1
+STR-084,Indore Arcade #084,West,Indore Vijay Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-085,Mumbai Square #085,West,Mumbai Bandra,Remodel,9.8838,10.2658,1.0,10.2658,15.6456,1,1
+STR-086,Pune Corner #086,West,Pune FC Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-087,Ahmedabad Galleria #087,West,Ahmedabad CG Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-088,Surat Arcade #088,West,Surat Dumas Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-089,Thane Square #089,West,Thane Ghodbunder,Close,2.5,8.019,1.0,8.019,17.4421,0,1
+STR-090,Indore Corner #090,West,Indore Vijay Nagar,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-091,Kolkata Arcade #091,East,Kolkata Park Street,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-092,Salt Square #092,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-093,Bhubaneswar Corner #093,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-094,Kolkata Galleria #094,East,Kolkata Park Street,Close,2.5,11.6135,1.0,11.6135,26.3811,0,1
+STR-095,Salt Arcade #095,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-096,Bhubaneswar Square #096,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-097,Kolkata Corner #097,East,Kolkata Park Street,Close,1.66,10.3044,1.0,10.3044,23.9656,0,1
+STR-098,Salt Galleria #098,East,Salt Lake Sec V,Close,1.94,7.4548,1.0,7.4548,16.5991,0,1
+STR-099,Bhubaneswar Arcade #099,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-100,Kolkata Square #100,East,Kolkata Park Street,Relocate,20.3642,28.7003,1.0,28.7003,51.0091,1,1
+STR-101,Salt Corner #101,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-102,Bhubaneswar Galleria #102,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-103,Kolkata Arcade #103,East,Kolkata Park Street,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-104,Salt Square #104,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-105,Bhubaneswar Corner #105,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-106,Patna Galleria #106,East,Patna Boring Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-107,Guwahati Arcade #107,East,Guwahati GS Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-108,Ranchi Square #108,East,Ranchi Main Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-109,Kolkata Corner #109,East,Kolkata Park Street,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-110,Salt Galleria #110,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-111,Bhubaneswar Arcade #111,East,Bhubaneswar Janpath,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-112,Patna Square #112,East,Patna Boring Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-113,Guwahati Corner #113,East,Guwahati GS Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-114,Ranchi Galleria #114,East,Ranchi Main Road,Remodel,12.2218,14.1675,1.0,14.1675,23.0108,1,1
+STR-115,Kolkata Arcade #115,East,Kolkata Park Street,Relocate,20.1607,26.8736,1.0,26.8736,46.6699,1,1
+STR-116,Salt Square #116,East,Salt Lake Sec V,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-117,Bhubaneswar Corner #117,East,Bhubaneswar Janpath,Close,1.94,8.8849,1.0,8.8849,20.1554,0,1
+STR-118,Patna Galleria #118,East,Patna Boring Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-119,Guwahati Arcade #119,East,Guwahati GS Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1
+STR-120,Ranchi Square #120,East,Ranchi Main Road,Hold,0.0,0.0,1.0,0.0,0.0,1,1

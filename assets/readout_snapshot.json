@@ -1,0 +1,89 @@
+{
+  "project": "Multi-Store Retail Four-Wall EBITDA & Solver Capital Allocation Model",
+  "data_source": "synthetic_seed_42",
+  "store_count": 120,
+  "stores_per_region": {
+    "North": 30,
+    "South": 30,
+    "West": 30,
+    "East": 30
+  },
+  "portfolio_pnl": {
+    "annual_sales_m": 12760.4469,
+    "cogs_m": 8228.7992,
+    "gross_margin_m": 4531.6477,
+    "gross_margin_pct": 0.355132,
+    "shrinkage_cost_m": 254.9466,
+    "store_payroll_m": 1752.3838,
+    "occupancy_rent_m": 1552.5563,
+    "four_wall_ebitda_m": 971.761,
+    "four_wall_ebitda_margin_pct": 0.076154,
+    "negative_ebitda_stores": 35,
+    "avg_sales_per_sqft_inr": 14086.63
+  },
+  "spatial_cannibalization": {
+    "radius_km": 3.0,
+    "clustered_pairs_count": 115,
+    "clustered_stores_count": 61,
+    "min_pair_distance_km": 0.0205,
+    "mean_pair_distance_km": 1.0525,
+    "min_transfer_factor": 0.55,
+    "mean_clustered_transfer_factor": 0.58
+  },
+  "milp_solver_base": {
+    "budget_cap_m": 180.0,
+    "min_stores_per_region": 26,
+    "total_capex_used_m": 179.7715,
+    "total_3yr_incremental_npv_m": 551.8975,
+    "total_annual_ebitda_lift_m": 294.215,
+    "active_stores": 104,
+    "action_counts": {
+      "Hold": 95,
+      "Remodel": 5,
+      "Relocate": 4,
+      "Close": 16
+    },
+    "regional_active_stores": {
+      "North": 26,
+      "South": 26,
+      "West": 26,
+      "East": 26
+    },
+    "regional_capex_m": {
+      "North": 57.224,
+      "South": 42.717,
+      "West": 19.0438,
+      "East": 60.7867
+    },
+    "regional_npv_m": {
+      "North": 131.7331,
+      "South": 142.932,
+      "West": 69.4414,
+      "East": 207.791
+    }
+  },
+  "greedy_baseline": {
+    "total_capex_used_m": 178.66,
+    "total_3yr_incremental_npv_m": 519.1569,
+    "active_stores": 104,
+    "action_counts": {
+      "Hold": 93,
+      "Remodel": 9,
+      "Relocate": 2,
+      "Close": 16
+    }
+  },
+  "milp_vs_greedy": {
+    "npv_lift_m": 32.7406,
+    "npv_lift_pct": 0.063065
+  },
+  "artifacts": {
+    "excel_workbook": "excel/Retail_Four_Wall_EBITDA_Solver.xlsx",
+    "charts": {
+      "waterfall": "images/fourwall_ebitda_waterfall.png",
+      "spatial": "images/spatial_cannibalization_map.png",
+      "frontier": "images/solver_budget_frontier.png",
+      "regional": "images/regional_action_allocation.png"
+    }
+  }
+}
