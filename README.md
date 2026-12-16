@@ -1,5 +1,7 @@
 # Multi-Store Retail Four-Wall EBITDA & Solver Capital Allocation Model
 
+**Live Streamlit App:** [https://pritampalit-official-retail-four-wall-ebitda-solver-app-oecje5.streamlit.app/](https://pritampalit-official-retail-four-wall-ebitda-solver-app-oecje5.streamlit.app/)
+
 An end-to-end Retail FP&A, Spatial Cannibalization, and Capital Allocation Optimization platform built with Python (`scipy.optimize.milp`, `numpy`, `pandas`), **Power Query (M)**, **OpenPyXL** (live Excel `SUMPRODUCT` & `COUNTIFS` Solver formulas), and **Streamlit**.
 
 ---
